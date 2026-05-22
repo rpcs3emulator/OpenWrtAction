@@ -356,7 +356,7 @@ jobs:
           # 1. 必须在 staging_dir/host/stamp/ 目录下，且以 .tools_compile_ 开头
           # 2. 必须在 staging_dir/target-*/stamp/ 目录下，且名字严格叫 .target_prereq
           
-          IGNORE_PATTERN="staging_dir/host/stamp/\.tools_compile_|staging_dir/target-[^/]+/stamp/\.target_prereq$|staging_dir/host/stamp/\.(zstd|flock|libdeflate|pkgconf|xz|tar|patch|m4)_"
+          IGNORE_PATTERN="staging_dir/host/stamp/\\.tools_compile_|staging_dir/target-[^/]+/stamp/\\.target_prereq$|staging_dir/host/stamp/\\.(zstd|flock|libdeflate|pkgconf|xz|tar|patch|m4)_"
 
           CHANGED_BASE=$(find openwrt/build_dir openwrt/staging_dir -type f -newer /workdir/base_compilation_marker -path "*/stamp/*" 2>/dev/null | \
                           grep -E -v "$IGNORE_PATTERN" | \
@@ -426,17 +426,34 @@ jobs:
           IMAGE_NAME="ghcr.io/${{ github.repository_owner }}/openwrt-base-cache-$PLATFORM_NAME:latest"
 
           docker build -t $IMAGE_NAME .
-          docker push $IMAGE_NAME
-          echo "✅ 分块多层缓存推送完毕！"
 
-          # 清理临时数据文件
+          # 👑 重试 3 次推送 GHCR，防止偶发网络超时
+          PUSH_OK=false
+          for i in {1..3}; do
+              echo "==== 尝试推送缓存到 GHCR ($i/3) ===="
+              if docker push $IMAGE_NAME; then
+                  PUSH_OK=true
+                  echo "✅ 分块多层缓存推送成功！"
+                  break
+              fi
+              if [ $i -lt 3 ]; then
+                  echo "⚠️ 推送失败(GHCR可能网络波动)，30秒后重试..."
+                  sleep 30
+              fi
+          done
+
+          # 清理临时数据文件（无论如何都执行）
           echo "==== 清理临时数据文件 ===="
           rm -rf layer* Dockerfile
-          docker rmi $IMAGE_NAME -f
-          docker builder prune -a -f
-          docker system prune -a -f
+          docker rmi $IMAGE_NAME -f 2>/dev/null || true
+          docker builder prune -a -f 2>/dev/null || true
+          docker system prune -a -f 2>/dev/null || true
           echo "✅ 清理临时数据文件完毕！"
           df -hT
+
+          if [ "$PUSH_OK" = false ]; then
+              echo "⚠️ GHCR缓存推送失败(3次均重试)，跳过缓存存档"
+          fi
 
   rerun-failed-jobs:
     runs-on: ubuntu-latest
