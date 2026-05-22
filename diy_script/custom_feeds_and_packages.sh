@@ -9,7 +9,7 @@ export repos=(
   "src-git OpenClash https://github.com/vernesong/OpenClash;master"
   "src-git nikki https://github.com/nikkinikki-org/OpenWrt-nikki.git;main"
   "src-git ghfu https://github.com/smallprogram/luci-app-ghfu.git;main"
-  "src-git lucky https://github.com/sirpdboy/luci-app-lucky.git;master"
+  "src-git lucky https://github.com/sirpdboy/luci-app-lucky.git;main"
 )
 
 # 自定义软件包列表
