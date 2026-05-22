@@ -1,9 +1,0 @@
-<details> <summary> <b>luci new commit log :rocket: </b> </summary>
-
-#### [:mega: Full Changelog. ](https://github.com/openwrt/luci/compare/cd18b8ef05a6f2793e2672943b3803bf122eb447...f17251c78d2c2b7060dcaf8c94fdf5c82c4ec9c6)  
-:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
-
-SHA|Author|Date|Message
--|-|-|-
-f17251c78d|Dirk Brenken|Mon May 18 23:23:50 2026 +0200|luci-app-banip: update 1.8.8-4
-</details>
