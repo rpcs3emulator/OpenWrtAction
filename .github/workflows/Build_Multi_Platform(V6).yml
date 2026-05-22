@@ -12,7 +12,7 @@ name: Build_ImmortalWrt_X86_64
 
 on:
   schedule:
-    - cron: '0 15 * * *'   # 每天 UTC 15:00 = 北京时间 23:00
+    - cron: '0 14 * * *'   # 每天 UTC 14:00 = 北京时间 22:00
   workflow_dispatch:
     inputs:
       ssh:
