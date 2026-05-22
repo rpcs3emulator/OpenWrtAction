@@ -132,7 +132,7 @@ jobs:
 
           if ! git diff --cached --quiet; then
             git config user.name "ametliu004"
-            git config user.email "ametliu004@gmail.com"
+            git config user.email "ametliu@gmail.com"
             git commit -m "Configuration: update code for ${{ matrix.source_code_platform }}"
 
             git checkout ${{ github.ref_name }}
@@ -259,7 +259,7 @@ jobs:
 
           if ! git diff --cached --quiet; then
             git config user.name "ametliu004"
-            git config user.email "ametliu004@gmail.com"
+            git config user.email "ametliu@gmail.com"
             git commit -m "Git Log: update code"
             git checkout ${{ github.ref_name }}
             git fetch origin
