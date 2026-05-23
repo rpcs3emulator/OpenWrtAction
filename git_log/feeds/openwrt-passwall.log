@@ -1,0 +1,9 @@
+<details> <summary> <b>openwrt-passwall new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/cf6991efc22a3fe7860749ca15c62629f30fbe2d...52809fc43b961cd13aad9f5a6d080ce9a59e5fae)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+52809fc4|handsomeji|Sat May 23 01:19:03 2026 +0800|luci: optimize
+</details>
