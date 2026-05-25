@@ -1,0 +1,9 @@
+<details> <summary> <b>luci-app-bandix-plus new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/timsaya/luci-app-bandix-plus/compare/22ab65de592afc77b50b89471921bd50d0829820...461c40fb6c822ac5f2126f8c28b2c6bc838e8f5b)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+461c40f|David Mandy|Tue May 26 00:10:28 2026 +0800|fix: unify uci config file name to bandix_plus
+</details>
