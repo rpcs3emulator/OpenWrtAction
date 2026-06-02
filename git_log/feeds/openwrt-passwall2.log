@@ -1,0 +1,9 @@
+<details> <summary> <b>openwrt-passwall2 new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall2/compare/6eb9ad0c658dda33406b8e9744146d34fb897a42...3183ffee877e9bd30da1e7f50ca9582a8ed66891)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+3183ffe|A-BO|Tue Jun 2 11:37:21 2026 +0800|luci: replace `reject` with `return` of xray dns outbound
+</details>

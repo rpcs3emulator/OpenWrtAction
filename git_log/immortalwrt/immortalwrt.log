@@ -1,13 +1,22 @@
 <details> <summary> <b>immortalwrt new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/immortalwrt/immortalwrt/compare/e8b0915940724cea2e104e4ea8c586cb80c25986...66d5a98acf4d08230b0305c965daa89d13d4614a)  
+#### [:mega: Full Changelog. ](https://github.com/immortalwrt/immortalwrt/compare/66d5a98acf4d08230b0305c965daa89d13d4614a...0a4de156a105702390aa6b3f9e86061084eeea91)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-66d5a98acf|Tianling Shen|Wed May 27 11:41:51 2026 +0800|uboot-sunxi: backport H616 DRAM fixes
-b08a7ebf15|Tianling Shen|Mon May 25 16:08:18 2026 +0800|aic8800: fix export symbols conflict in usb driver
-31a887c519|Tianling Shen|Fri May 22 14:33:03 2026 +0800|aic8800: fix pcie/usb driver build for mips
-eb61b4c7e9|Tianling Shen|Thu May 21 17:21:18 2026 +0800|aic8800: fix build with mips
-139026dc11|Tianling Shen|Wed Mar 18 09:56:04 2026 +0800|aic8800: Update to V5.0_2026_0123_5f7be68d
+0a4de156a1|Abramk|Tue Jun 2 09:41:44 2026 +0800|kernel: fix ecc support for FM25G02B
+697d67e8a4|Tianling Shen|Tue Jun 2 15:20:25 2026 +0800|Merge Official Source
+78c88ce188|Guoxin Pu|Thu May 28 15:46:20 2026 +0800|image: fix per device targz rootfs wrong suffix and redundant images
+3b15a20535|Robert Marko|Thu Mar 5 13:22:35 2026 +0100|firmware-utils: update to Git HEAD (2026-03-05)
+601e0674ae|Robert Marko|Mon May 25 21:26:14 2026 +0200|mvebu: cortexa53: uDPU/eDPU: update active bootscript as well
+fbf01b4d62|Robert Marko|Mon Feb 23 17:41:18 2026 +0100|mvebu: cortexa53: uDPU/eDPU convert to dual firmware (A/B)
+526efddf7b|Robert Marko|Sat May 23 18:19:58 2026 +0200|fstools: update to Git HEAD (2026-05-23)
+c4c164eaa6|Robert Marko|Wed May 20 16:42:28 2026 +0200|fstools: update to Git HEAD (2026-03-17)
+f5a53f3202|Robert Marko|Tue Feb 17 13:35:55 2026 +0100|mvebu: cortex-a53: uDPU/eDPU: cleanup recipe a bit
+f521e161d5|Robert Marko|Tue Feb 17 13:00:04 2026 +0100|mvebu: move FitImage recipe to generic image Makefile
+9cf794cff1|Shiji Yang|Sat May 23 20:36:07 2026 +0800|kernel: bump 6.12 to 6.12.91
+0eaee44870|Shiji Yang|Wed May 20 19:48:32 2026 +0800|kernel: bump 6.12 to 6.12.90
+ddcf755363|John Audia|Fri May 15 15:44:06 2026 -0400|kernel: bump 6.12 to 6.12.89
+797171a359|John Audia|Thu May 14 11:40:33 2026 -0400|kernel: bump 6.12 to 6.12.88
 </details>
