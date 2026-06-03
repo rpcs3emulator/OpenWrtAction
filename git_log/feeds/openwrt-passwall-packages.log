@@ -1,0 +1,9 @@
+<details> <summary> <b>openwrt-passwall-packages new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall-packages/compare/51dc9009a90909e58c7915f1fa8d0fe9fce1a1c0...cf2e235a79672be6c99eceb5268d7bbe2496860f)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+cf2e235|David Mandy|Thu Jun 4 01:53:03 2026 +0800|remove unused packages - shadowsocks-libev - trojan-plus - tuic-client - update ci code
+</details>
