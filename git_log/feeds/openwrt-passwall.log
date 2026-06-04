@@ -1,12 +1,9 @@
 <details> <summary> <b>openwrt-passwall new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/9b480d399ff451dc96be92498440b0a1d17ed633...d28817fa5bac603da8441201337f50286c563e36)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/d28817fa5bac603da8441201337f50286c563e36...2d81950fada8f0710e40bec8373c5180ef1876b5)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-d28817fa|A-BO|Wed Jun 3 21:15:36 2026 +0800|luci: optimize shunt rule
-91ad802a|A-BO|Wed Jun 3 19:53:47 2026 +0800|luci: rename xray inbounds' `clients/accounts` to `users` (> 26.5.3)
-54aee28e|A-BO|Wed Jun 3 19:47:28 2026 +0800|luci: optimize fetch `pinnedPeerCertSha256`
-3b418598|A-BO|Wed Jun 3 14:07:24 2026 +0800|luci: hide unsupported settings for socks and http
+2d81950f|A-BO|Thu Jun 4 11:38:54 2026 +0800|luci: bypass private IP DNS resolution loop
 </details>
