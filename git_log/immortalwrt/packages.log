@@ -1,25 +1,25 @@
 <details> <summary> <b>packages new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/immortalwrt/packages/compare/01d0fb06d470a59fe90c29860fc4027d4ef1afa8...28e08e4d3b5b084e1052f23cede887d64b00ce7d)  
+#### [:mega: Full Changelog. ](https://github.com/immortalwrt/packages/compare/28e08e4d3b5b084e1052f23cede887d64b00ce7d...369cb07b77dd9b8f61e01d5d3f4f2f2dd8065371)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-28e08e4d3|Tianling Shen|Mon Jun 29 14:30:42 2026 +0800|Node.js: sync with upstream source
-2d850d260|Tianling Shen|Mon Jun 29 14:27:07 2026 +0800|Merge Official Source
-f514c565a|Hauke Mehrtens|Sun Jun 28 01:02:21 2026 +0200|banip: release 1.8.10-1
-830e5276a|Hauke Mehrtens|Sun Jun 28 01:02:21 2026 +0200|cgi-io: update to Git HEAD (2026-06-28)
-ffc3606b8|Rui Salvaterra|Thu Jun 25 14:56:13 2026 +0100|tor: update to 0.4.9.10 stable
-130534e10|Thibaut VARÈNE|Mon Jun 22 20:06:01 2026 +0200|uspot: update to Git HEAD (2026-06-22)
-88e34c020|Chester A. Unal|Fri Jun 26 07:56:20 2026 +0100|bsbf-resources: add conffiles for bsbf-bonding and bsbf-mptcp
-135d391b8|Erik Conijn|Thu Jun 11 14:50:58 2026 +0200|openvpn: set ENABLE-DCO default to n
-d011e9936|Qingfang Deng|Thu Apr 23 13:23:43 2026 +0800|ovpn-dco: work around EIP-197 incompatibility
-b19d06c83|Andy Chiang|Mon Apr 20 00:27:15 2026 +0700|openvpn: add kmod-ovpn-backports dependency
-10819afeb|Chester A. Unal|Wed Jun 24 19:58:37 2026 +0100|bsbf-resources: update to GIT HEAD of 2026-06-24
-f9656b220|Alexandru Ardelean|Thu Apr 16 21:15:27 2026 +0300|vobject: update to 0.9.9; add test.sh
-84a86faaf|Daniel F. Dickinson|Thu May 7 03:04:18 2026 -0400|radicale3: bump version and adjust dependencies
-376e082e3|Daniel F. Dickinson|Thu May 7 03:00:02 2026 -0400|radicale3: clean out cspell hints
-575e71df8|Hirokazu MORIKAWA|Mon Jun 22 20:36:36 2026 +0900|node: bump to 22.23.0
+369cb07b7|Tianling Shen|Thu Jul 2 10:07:56 2026 +0800|Merge Official Source
+b08ce5546|Tianling Shen|Thu Jul 2 09:40:56 2026 +0800|node-pnpm: fix host install
+e0a945186|Erik Conijn|Sat Jun 20 08:54:39 2026 +0200|netbird: update to 0.73.2
+028372089|Bruce Chen|Tue Jun 30 19:10:17 2026 +0800|aliyun-cli: update to 3.4.0
+182d7e14b|Wei-Ting Yang|Sun Jun 28 11:19:05 2026 +0800|expat: update to 2.8.2
+c00e6f28a|Niklas Thorild|Mon Jun 29 20:35:55 2026 +0200|telegraf: update to 1.39.1
+bf2a2b39f|Josef Schlehofer|Mon Jun 29 12:54:31 2026 +0200|ci: trigger build on pull_request and wait for FormalityCheck
+ef0ef18f5|Josef Schlehofer|Mon Jun 29 12:28:55 2026 +0200|ci: update trigger to check_suite for test build
+6ba04980e|Josef Schlehofer|Sun Jun 28 21:31:48 2026 +0200|ci: replace GitHub actions (labeler, formalities) by webhook
+fef9428c8|Josef Schlehofer|Tue Jun 23 22:01:26 2026 +0200|ci: labeler: avoid checking out fork codebase
+00478e666|dependabot[bot]|Sat Jun 20 21:12:31 2026 +0000|ci: bump actions/checkout from 6 to 7
+04e1c87f3|Josef Schlehofer|Tue May 12 12:45:13 2026 +0200|Revert "ci: cancel in-progress Test and Build runs on PR update"
+ae7cbeab8|Hauke Mehrtens|Sun May 10 20:20:27 2026 +0200|ci: cancel in-progress Test and Build runs on PR update
+47693f58e|George Sapkin|Mon Nov 10 18:14:03 2025 +0200|ci: mark and close PRs with formality issues
+6a5e7a77d|George Sapkin|Fri May 1 15:28:59 2026 +0300|ci: relax subject and line length checks
 
 
 </details>
