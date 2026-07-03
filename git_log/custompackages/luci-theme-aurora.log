@@ -1,10 +1,9 @@
 <details> <summary> <b>luci-theme-aurora new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/eamonxg/luci-theme-aurora/compare/3c3afcd7d37cfd842409a33cb7fdb751036b62f9...aecf9faa1000e76266e2eebe267eb98de592e639)  
+#### [:mega: Full Changelog. ](https://github.com/eamonxg/luci-theme-aurora/compare/aecf9faa1000e76266e2eebe267eb98de592e639...ff8ba76f05876692ff60c32a30e05d84251a5337)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-aecf9fa|eamonxg|Thu Jul 2 15:54:37 2026 +0800|perf: optimize mega-menu reveal and close animations (#83)
-2de5a76|Eamon|Thu Jul 2 10:33:08 2026 +0800|build: sync .ut files over ssh stdin instead of scp
+ff8ba76|eamonxg|Fri Jul 3 01:14:49 2026 +0800|feat: expand mega-menu section icon map (#84)
 </details>
