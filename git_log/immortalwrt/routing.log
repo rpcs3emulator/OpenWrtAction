@@ -1,0 +1,10 @@
+<details> <summary> <b>routing new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/openwrt/routing/compare/76c933906c616a4cdf865611af0a381787bd87b8...de57b0034129133116372fccc34116e8760adb38)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+de57b00|Toke Høiland-Jørgensen|Fri Jul 31 11:08:08 2026 +0200|bird3: bump to v3.3.2
+c872ae2|Josef Schlehofer|Thu Jul 9 21:18:12 2026 +0200|ci: use openwrt-bot-worker for formalities
+</details>
