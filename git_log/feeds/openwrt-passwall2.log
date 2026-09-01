@@ -1,10 +1,25 @@
 <details> <summary> <b>openwrt-passwall2 new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall2/compare/5ef64bc0802924bc8fe2a0a06ce737dcb2905542...c1d3d4f0551d4f2f6b5fbb86b5ac8428af7853d2)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall2/compare/c1d3d4f0551d4f2f6b5fbb86b5ac8428af7853d2...12b33906ae89f62db5ee3a4d52c1b3294071b2c7)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-c1d3d4f|garshany|Tue Aug 4 09:29:56 2026 +0300|luci: don't record a restart entry when the binary is missing (#1203)
-5b3ab64|garshany|Mon Aug 3 22:46:50 2026 +0300|luci-app-passwall2: fix hang on start with non-tty stdin (#1202)
+12b3390|A-BO|Mon Aug 31 23:05:40 2026 +0800|luci: optimize shunt route
+3f9339a|SwordKing|Mon Aug 31 17:45:45 2026 +0800|luci: optimize haproxy config (#1252)
+45631b4|A-BO|Fri Aug 28 09:53:47 2026 +0800|luci: support hysteria2 realm `portMapping`
+fb2a20b|A-BO|Thu Aug 27 23:56:18 2026 +0800|luci: optimize the geoview cache cleanup logic
+93a3fa5|handsomeji|Thu Aug 27 23:37:46 2026 +0800|luci: re-add direct DNS option
+0179546|handsomeji|Sun Aug 30 00:35:18 2026 +0800|luci: adjust and optimize
+98fc727|itoywh|Fri Aug 28 18:11:22 2026 +0800|luci: clarify psw2_vps log - gate LB log on balancing_enable, restore anti-loop log (#1247)
+cc074ed|handsomeji|Thu Aug 27 17:54:42 2026 +0800|luci: re-add ACL process log
+cadf37f|handsomeji|Thu Aug 27 15:30:08 2026 +0800|luci: fix missing dnsmasq dns redirect logic
+1999056|handsomeji|Thu Aug 27 17:03:33 2026 +0800|luci: fix IPv6 remote DNS
+9badadf|handsomeji|Thu Aug 27 00:21:47 2026 +0800|luci: bump to 26.8.27
+8244f14|Eldar Timraleev|Wed Aug 26 19:19:59 2026 +0300|luci: Fix ACL UDP and DNS rule regressions (#1241)
+cd98cbb|handsomeji|Wed Aug 26 23:55:44 2026 +0800|luci: improved js luci logic
+0551d5a|A-BO|Tue Aug 25 11:41:03 2026 +0800|luci: fix socks
+b72a171|A-BO|Mon Aug 24 20:52:14 2026 +0800|add .gitattributes
+
+
 </details>

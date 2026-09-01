@@ -1,0 +1,25 @@
+<details> <summary> <b>openwrt-passwall-packages new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall-packages/compare/74316d5b05313023e575f8eba7eec7e2f7bdd52a...b31fecf0ab40606e35864c21c3988b9daf3c441b)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+b31fecf|David Mandy|Mon Aug 31 13:25:24 2026 +0800|sing-box: update to 1.14.0 (#719)
+ca9248d|David Mandy|Sun Aug 30 21:24:00 2026 +0800|sing-box: update to 1.13.21 (#718)
+b2d6f23|David Mandy|Sat Aug 29 22:15:31 2026 +0800|sing-box: update to 1.13.20 (#717)
+c9a416c|David Mandy|Sat Aug 29 21:07:45 2026 +0800|v2ray-geosite: update to 202608290326 (#715)
+c6cdff1|David Mandy|Sat Aug 29 21:07:23 2026 +0800|v2ray-geoip: update to 202608270741 (#716)
+e13e463|David Mandy|Thu Aug 27 03:48:01 2026 +0800|shadowsocks-rust: update to 1.25.0 (#714)
+a8302d5|David Mandy|Wed Aug 26 19:11:32 2026 +0800|v2ray-geoip: update to 202608200014 (#712)
+368afcc|David Mandy|Wed Aug 26 19:11:19 2026 +0800|v2ray-geosite: update to 202608252219 (#713)
+f7f253d|David Mandy|Sun Aug 23 10:15:36 2026 +0800|hysteria: update to 2.12.2 (#711)
+50de2d7|David Mandy|Mon Aug 17 18:51:54 2026 +0800|sing-box: update to 1.13.19 (#709)
+79b4048|David Mandy|Mon Aug 17 18:19:08 2026 +0800|v2ray-geosite: update to 202608162214 (#708)
+3d8c42f|David Mandy|Mon Aug 17 18:18:55 2026 +0800|v2ray-geoip: update to 202608130025 (#710)
+b4f719f|David Mandy|Sun Aug 9 21:00:27 2026 +0800|v2ray-geoip: update to 202608060031 (#707)
+ec035dd|David Mandy|Sun Aug 9 21:00:12 2026 +0800|v2ray-geosite: update to 202608082221 (#706)
+8ab33b1|David Mandy|Sun Aug 9 17:34:19 2026 +0800|sing-box: update to 1.13.18 (#705)
+
+
+</details>

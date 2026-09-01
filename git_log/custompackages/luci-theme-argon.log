@@ -1,0 +1,16 @@
+<details> <summary> <b>luci-theme-argon new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/jerrykuku/luci-theme-argon/compare/02f355680a34af50241eb10d9a5352a94808f4dd...ddefe5f05ca334dba10d2d65d25ebf14e986ee88)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+ddefe5f|github-actions[bot]|Mon Aug 24 10:13:00 2026 +0800|docs: sync release notes for v2.4.7
+2a28799|老竭力|Mon Aug 24 10:04:54 2026 +0800|Merge pull request #702 from Aethersailor/codex/refactor-openclash-argon-adapter
+79c07d7|Aethersailor|Sat Aug 15 18:46:27 2026 +0800|refactor(openclash): consolidate Argon theme adapter
+86c3156|老竭力|Sun Aug 9 23:31:52 2026 +0800|Merge pull request #700 from smallprogram/master
+3ac618d|David Mandy|Sun Aug 9 21:25:29 2026 +0800|fixed: Issue where browser tabs were displayed incorrectly.
+e2935dc|老竭力|Fri Aug 7 15:29:23 2026 +0800|refactor: simplify theme metadata and assets
+abf2917|老竭力|Fri Aug 7 14:25:55 2026 +0800|Merge pull request #698 from Aethersailor/codex/fix-openclash-ui-compat
+e46dce0|Aethersailor|Fri Aug 7 11:11:13 2026 +0800|fix(openclash): correct form and table spacing
+</details>
