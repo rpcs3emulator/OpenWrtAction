@@ -1,25 +1,13 @@
 <details> <summary> <b>openwrt-passwall new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/fbc8c1fbae9515ad344b6e9e7238f35ef9ab143c...56adb0e2cbcf17e419524d46841d77a79474f327)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/56adb0e2cbcf17e419524d46841d77a79474f327...8347d3034f2ec6ef87dd1eca41a93017ae85fc4e)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-56adb0e2|A-BO|Tue Sep 1 10:40:58 2026 +0800|luci: 26.9.1
-5acbe52d|A-BO|Tue Sep 1 10:38:38 2026 +0800|luci: update WeChat C2C Xray domain exclusion to regex
-41a38af7|A-BO|Tue Sep 1 10:14:33 2026 +0800|luci: update default rules
-2155bdc2|A-BO|Mon Aug 31 23:04:15 2026 +0800|luci: optimize shunt route
-7d1d1cef|A-BO|Mon Aug 31 16:15:42 2026 +0800|luci: repair and optimize
-2e5e6b9a|A-BO|Sun Aug 30 15:47:12 2026 +0800|luci: adjust and optimize
-bbd09893|A-BO|Sat Aug 29 22:38:05 2026 +0800|luci: enhance backup and restore functionality
-93695ef4|lwb1978|Sat Aug 29 02:24:49 2026 +0800|luci: optimize filter node ip
-3438bb2b|A-BO|Fri Aug 28 16:52:46 2026 +0800|luci: set sing-box fakedns `remote_rewrite_ttl` to fixed 30s
-cb25935e|A-BO|Fri Aug 28 13:20:34 2026 +0800|luci: Fix sniffing excluded domains in xray
-06815f9f|A-BO|Fri Aug 28 09:53:47 2026 +0800|luci: support hysteria2 realm `portMapping`
-b7de80c3|A-BO|Fri Aug 28 08:56:17 2026 +0800|luci: support hysteria2 ech
-d3ed7d7d|A-BO|Thu Aug 27 23:56:18 2026 +0800|luci: optimize the geoview cache cleanup logic
-e1c877d7|A-BO|Thu Aug 27 22:26:10 2026 +0800|luci: optimize rule update logic
-04be41df|A-BO|Thu Aug 27 20:25:15 2026 +0800|luci: fix IPv6 DNS
-
-
+8347d303|A-BO|Wed Sep 2 21:52:52 2026 +0800|luci: add snell with Sing-Box v1.14.0
+0572d47c|A-BO|Wed Sep 2 21:20:59 2026 +0800|luci: optimize
+4245ff30|A-BO|Wed Sep 2 21:02:54 2026 +0800|luci: add `http client` in sing-box
+15de1532|A-BO|Wed Sep 2 20:36:29 2026 +0800|luci: clean up code
+7bfd1739|A-BO|Wed Sep 2 11:20:17 2026 +0800|luci: fix geo view
 </details>
