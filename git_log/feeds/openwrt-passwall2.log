@@ -1,9 +1,0 @@
-<details> <summary> <b>openwrt-passwall2 new commit log :rocket: </b> </summary>
-
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall2/compare/5901e5fea7e19dfd4219cc72513957c266587680...2de5aee7a4c704a5b689fdab47b97a18ad11c1a2)  
-:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
-
-SHA|Author|Date|Message
--|-|-|-
-2de5aee|A-BO|Sat Oct 3 15:52:02 2026 +0800|luci: output geoview error messages
-</details>
