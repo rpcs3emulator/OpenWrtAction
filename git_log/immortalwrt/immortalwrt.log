@@ -1,12 +1,25 @@
 <details> <summary> <b>immortalwrt new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/immortalwrt/immortalwrt/compare/313718c25f206cdeee399bdc6c002b7388c9a513...89dfac46c9f1eaeb56c6cf49eb289b4475f446f7)  
+#### [:mega: Full Changelog. ](https://github.com/immortalwrt/immortalwrt/compare/89dfac46c9f1eaeb56c6cf49eb289b4475f446f7...84b665b5de552e297d0f7d755b88a46fc0cfeb13)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-89dfac46c9|Tianling Shen|Sun Oct 4 17:54:28 2026 +0800|Merge Official Source
-69c6eebf56|Hauke Mehrtens|Thu Oct 1 01:48:34 2026 +0200|mac80211: update to version 6.18.55
-5545740354|Tianling Shen|Thu May 21 17:00:34 2026 +0800|valgrind: fix ARMv7 detection on AArch64
-15421742a9|Michael Pfeifroth|Mon Jun 22 14:13:37 2026 +0200|wifi-scripts: enforce WPA3 for all encryption types on 6 GHz
+84b665b5de|Tianling Shen|Fri Oct 23 11:22:13 2026 +0800|Merge Official Source
+4a686570eb|Hauke Mehrtens|Wed Oct 21 01:07:45 2026 +0200|ca-certificates: blacklist "emSign ECC Root CA - G3"
+6e05e0474c|Mieczyslaw Nalewaj|Sat Oct 17 17:26:06 2026 +0200|ipq806x: stmmac: force netdev name from DT ethernet alias
+a9291399cb|Mieczyslaw Nalewaj|Mon Sep 14 11:10:20 2026 +0200|ipq806x: fix ethernet aliases
+96f566f4a4|Tianling Shen|Tue Oct 20 17:10:52 2026 +0800|Merge Official Source
+450459bef3|Hauke Mehrtens|Sun Oct 18 02:11:07 2026 +0200|OpenWrt v25.12.6: revert to branch defaults
+64900e756e|Hauke Mehrtens|Sun Oct 18 02:11:00 2026 +0200|OpenWrt v25.12.6: adjust config defaults
+981c978eff|Josef Schlehofer|Wed Sep 30 13:30:47 2026 +0200|mac80211: realtek: use long TX report timeout for non-PCIe
+6790b06125|Yalei Zang|Wed Sep 23 20:54:42 2026 +0800|airoha: backport EN7581 device-tree updates
+214e26e407|Tianling Shen|Fri Oct 16 11:11:22 2026 +0800|Merge Official Source
+9f89ef7bd2|David Bauer|Fri Oct 16 00:48:16 2026 +0200|hostapd: bump PKG_RELEASE
+3f0f32ac6b|Felix Fietkau|Wed Mar 18 15:58:52 2026 +0000|hostapd: ubus: fix beacon request reporting detail field size
+8ff015a72b|Felix Fietkau|Wed Mar 18 15:58:37 2026 +0000|hostapd: ubus: fix beacon request buffer overflow with reporting detail
+fd75710151|John Crispin|Tue Jul 29 14:04:16 2025 +0200|hostapd: add reporting detail support to RRM beacon request
+da898a239d|Hsiu-Chi Tsai|Fri Oct 9 06:54:16 2026 +0800|ramips: ethernet: ralink: check napi_complete_done() result
+
+
 </details>

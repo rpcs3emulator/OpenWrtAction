@@ -1,14 +1,25 @@
 <details> <summary> <b>openwrt-passwall new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/75be384bc0cf124e28b159f6a0a6cb4b946a5242...a60c49eb21ee4514e4d829970882e7d01bacea3c)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/a60c49eb21ee4514e4d829970882e7d01bacea3c...6463f08e48ab4f2885337e27bfce8559934bcffe)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-a60c49eb|A-BO|Sun Oct 4 22:18:34 2026 +0800|luci: bump 26.10.4
-8190b02a|A-BO|Sun Oct 4 22:15:51 2026 +0800|luci: add quic receive window settings for hy2
-d7584ecd|A-BO|Sun Oct 4 20:40:50 2026 +0800|luci: add LuCI main program update function
-2ccbd9a1|A-BO|Sun Oct 4 14:42:27 2026 +0800|luci: adjust LuCI get remote version number logic
-b27c3899|A-BO|Sun Oct 4 12:42:13 2026 +0800|luci: add download progress display in app updates
-e9117b8a|A-BO|Sun Oct 4 11:17:03 2026 +0800|luci: optimize github proxy in app update
+6463f08e|A-BO|Thu Oct 29 00:30:38 2026 +0800|luci: bump 26.10.29
+1a98d739|A-BO|Thu Oct 29 00:29:12 2026 +0800|luci: update default rules
+4a93f542|A-BO|Thu Oct 29 00:00:19 2026 +0800|luci: fix update failures on legacy LuCI
+4d9ea4b9|A-BO|Wed Oct 28 22:50:17 2026 +0800|luci: replace node-list custom modal group dropdowns with native LuCI widgets
+f987bb91|A-BO|Wed Oct 28 21:17:45 2026 +0800|luci: optimize
+f290223d|iIl1o0O304|Wed Oct 28 11:14:47 2026 +0800|luci: set QUIC max window size to the same value as init for Hysteria2/Xray (#4503)
+fcd519ec|A-BO|Tue Oct 27 22:09:28 2026 +0800|luci: unify node list filter control heights across themes
+906f4f8c|A-BO|Tue Oct 27 20:33:53 2026 +0800|luci: cache sing-box build tags alongside version
+61cbd869|A-BO|Sun Oct 25 23:09:25 2026 +0800|luci: validate Geo files when SHA256 checksums are unavailable
+031ed98f|A-BO|Sun Oct 25 18:07:45 2026 +0800|luci: fixup
+4b74bdd7|A-BO|Sat Oct 24 20:16:54 2026 +0800|luci: add gfwlist fallback for GFW routing when geosite lacks GFW tag
+5fd61e34|A-BO|Sat Oct 24 13:49:02 2026 +0800|luci: fix missing VLESS decryption when no valid users are configured
+2a47869b|A-BO|Sat Oct 24 13:36:41 2026 +0800|luci: add click-to-sort and filters on the node list
+409d28cc|A-BO|Fri Oct 23 19:49:20 2026 +0800|luci: optimize
+d7ac1c5e|David Mandy|Fri Oct 23 00:40:35 2026 +0800|readme update Signed-off-by: David Mandy <smallprogramzhusir@gmail.com>
+
+
 </details>
