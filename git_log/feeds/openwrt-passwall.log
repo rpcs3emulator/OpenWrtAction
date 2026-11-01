@@ -1,25 +1,17 @@
 <details> <summary> <b>openwrt-passwall new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/a60c49eb21ee4514e4d829970882e7d01bacea3c...6463f08e48ab4f2885337e27bfce8559934bcffe)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/6463f08e48ab4f2885337e27bfce8559934bcffe...2a38efbb4a87c904a16c37735388daec28c9c8fd)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
+2a38efbb|A-BO|Sun Nov 1 13:11:14 2026 +0800|luci: restart rpcd only when ACL file changes during luci update
+7fd613a2|RoomWithOutRoof|Sun Nov 1 12:26:17 2026 +0800|luci: fix typos in English help text and comments (#4506)
+c873b70e|A-BO|Sat Oct 31 12:51:04 2026 +0800|luci: normalize whitespace
+78da09fa|A-BO|Fri Oct 30 21:42:38 2026 +0800|luci: normalize app update row spacing across themes
+997e2f1c|A-BO|Fri Oct 30 08:57:55 2026 +0800|luci: fix mkcp-legacy entry order in Xray finalmask
+d5795638|A-BO|Thu Oct 29 20:59:41 2026 +0800|luci: enhance app version display with additional styling
+4dbe7ce4|A-BO|Thu Oct 29 19:20:02 2026 +0800|luci: move installation cache cleanup to uci-defaults
+ff82e10c|A-BO|Thu Oct 29 00:30:38 2026 +0800|luci: bump 26.10.29
 6463f08e|A-BO|Thu Oct 29 00:30:38 2026 +0800|luci: bump 26.10.29
-1a98d739|A-BO|Thu Oct 29 00:29:12 2026 +0800|luci: update default rules
-4a93f542|A-BO|Thu Oct 29 00:00:19 2026 +0800|luci: fix update failures on legacy LuCI
-4d9ea4b9|A-BO|Wed Oct 28 22:50:17 2026 +0800|luci: replace node-list custom modal group dropdowns with native LuCI widgets
-f987bb91|A-BO|Wed Oct 28 21:17:45 2026 +0800|luci: optimize
-f290223d|iIl1o0O304|Wed Oct 28 11:14:47 2026 +0800|luci: set QUIC max window size to the same value as init for Hysteria2/Xray (#4503)
-fcd519ec|A-BO|Tue Oct 27 22:09:28 2026 +0800|luci: unify node list filter control heights across themes
-906f4f8c|A-BO|Tue Oct 27 20:33:53 2026 +0800|luci: cache sing-box build tags alongside version
-61cbd869|A-BO|Sun Oct 25 23:09:25 2026 +0800|luci: validate Geo files when SHA256 checksums are unavailable
-031ed98f|A-BO|Sun Oct 25 18:07:45 2026 +0800|luci: fixup
-4b74bdd7|A-BO|Sat Oct 24 20:16:54 2026 +0800|luci: add gfwlist fallback for GFW routing when geosite lacks GFW tag
-5fd61e34|A-BO|Sat Oct 24 13:49:02 2026 +0800|luci: fix missing VLESS decryption when no valid users are configured
-2a47869b|A-BO|Sat Oct 24 13:36:41 2026 +0800|luci: add click-to-sort and filters on the node list
-409d28cc|A-BO|Fri Oct 23 19:49:20 2026 +0800|luci: optimize
-d7ac1c5e|David Mandy|Fri Oct 23 00:40:35 2026 +0800|readme update Signed-off-by: David Mandy <smallprogramzhusir@gmail.com>
-
-
 </details>
