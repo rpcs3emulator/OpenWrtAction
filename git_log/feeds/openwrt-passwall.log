@@ -1,17 +1,9 @@
 <details> <summary> <b>openwrt-passwall new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/6463f08e48ab4f2885337e27bfce8559934bcffe...2a38efbb4a87c904a16c37735388daec28c9c8fd)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/2a38efbb4a87c904a16c37735388daec28c9c8fd...cde9833e1e4361953e6b48ce3f9ae158d37cf268)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-2a38efbb|A-BO|Sun Nov 1 13:11:14 2026 +0800|luci: restart rpcd only when ACL file changes during luci update
-7fd613a2|RoomWithOutRoof|Sun Nov 1 12:26:17 2026 +0800|luci: fix typos in English help text and comments (#4506)
-c873b70e|A-BO|Sat Oct 31 12:51:04 2026 +0800|luci: normalize whitespace
-78da09fa|A-BO|Fri Oct 30 21:42:38 2026 +0800|luci: normalize app update row spacing across themes
-997e2f1c|A-BO|Fri Oct 30 08:57:55 2026 +0800|luci: fix mkcp-legacy entry order in Xray finalmask
-d5795638|A-BO|Thu Oct 29 20:59:41 2026 +0800|luci: enhance app version display with additional styling
-4dbe7ce4|A-BO|Thu Oct 29 19:20:02 2026 +0800|luci: move installation cache cleanup to uci-defaults
-ff82e10c|A-BO|Thu Oct 29 00:30:38 2026 +0800|luci: bump 26.10.29
-6463f08e|A-BO|Thu Oct 29 00:30:38 2026 +0800|luci: bump 26.10.29
+cde9833e|A-BO|Mon Nov 2 11:31:46 2026 +0800|luci: validate update assets before starting downloads
 </details>

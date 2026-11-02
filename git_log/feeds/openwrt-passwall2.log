@@ -1,18 +1,9 @@
 <details> <summary> <b>openwrt-passwall2 new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall2/compare/36752bf8e12bd979986bfee642e3ea402b2236a1...be8d917a3b88a090c084540af9bb9c1864578552)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall2/compare/be8d917a3b88a090c084540af9bb9c1864578552...8c67190debee97bc2b3d68c3e41521ba9ddea3b5)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-be8d917a|bruceliu1388|Sun Nov 1 13:10:48 2026 +0800|luci: restart rpcd only when ACL file changes during luci update (#1339)
-b6110387|A-BO|Sun Nov 1 12:33:58 2026 +0800|luci: fix typos in English help text and comments
-d08e7f88|A-BO|Sat Oct 31 13:02:18 2026 +0800|luci: normalize whitespace
-6e06876b|A-BO|Fri Oct 30 21:53:01 2026 +0800|luci: normalize app update row spacing across themes
-e16790ad|A-BO|Fri Oct 30 09:05:52 2026 +0800|luci: fix mkcp-legacy entry order in Xray finalmask
-90445447|Jackie Han|Thu Oct 29 19:37:57 2026 +0800|luci: enhance app version display with additional styling (#1337)
-d472f8b6|A-BO|Thu Oct 29 19:25:12 2026 +0800|luci: optimize installation cache cleanup
-b7ec339b|A-BO|Thu Oct 29 09:19:54 2026 +0800|luci: bump 26.10.29
-6124c2a8|Denis|Thu Oct 29 04:14:35 2026 +0300|luci: flush NFTSet/IPSet when GeoIP data parsing changes (#1336)
-36752bf8|A-BO|Thu Oct 29 00:33:41 2026 +0800|luci: bump 26.10.29
+8c67190|A-BO|Mon Nov 2 11:44:46 2026 +0800|luci: validate update assets before starting downloads
 </details>
