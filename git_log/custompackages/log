@@ -2,7 +2,7 @@ luci-theme-argon:378db9f62bdc843cc71c58a9c01f94b817508c66
 luci-app-argon-config:9f096c916c16be8075610dd137d3b18982f81f1e
 luci-theme-kucat:1c8e7f7c1052552f4fac09d60e5adc07ed33bfa3
 luci-app-kucat-config:e51de5e4f9c98c234777c26948ff454a2ae3dc99
-luci-theme-aurora:a09fc305fc015f722ef4ad9ed07f8b3f29e3386e
+luci-theme-aurora:a80c7980f9e07f15df81dbadf0ec045bc0605569
 luci-app-adguardhome:37fdf502b99328b37c9ef4c4387f069f67253f85
 luci-app-mosdns:dbdd91ab8ac8b079b6a3ca1a48d99e970d17111b
 openwrt-bandix:0760d1f5b52d1a2317dfd171ab00fe6543a9a0c4

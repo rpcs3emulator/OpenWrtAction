@@ -1,9 +1,10 @@
 <details> <summary> <b>openwrt-passwall new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/2a38efbb4a87c904a16c37735388daec28c9c8fd...cde9833e1e4361953e6b48ce3f9ae158d37cf268)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/cde9833e1e4361953e6b48ce3f9ae158d37cf268...0b969d5a49743a9725c8dc283b01753c5217dd0d)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-cde9833e|A-BO|Mon Nov 2 11:31:46 2026 +0800|luci: validate update assets before starting downloads
+0b969d5a|lwb1978|Tue Nov 3 23:26:50 2026 +0800|luci: bump 26.11.3
+86272672|lwb1978|Tue Nov 3 20:09:28 2026 +0800|luci: fix the haproxy port auto-fill error
 </details>
