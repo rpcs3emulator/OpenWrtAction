@@ -1,0 +1,25 @@
+<details> <summary> <b>immortalwrt new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/immortalwrt/immortalwrt/compare/7e9c221aed5a738a24d2665dc80184a84c9ec595...4cf71fbc63611efdfb7f1bf78c2c2b741ea175ce)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+4cf71fbc63|Tianling Shen|Tue Dec 8 10:05:14 2026 +0800|Merge Official Source
+058ca1e222|Ivan Pavlov|Fri Sep 25 09:55:58 2026 +0300|libpcap: update to 1.10.7
+e48fa23abf|Andrii Kuiukoff|Tue Jun 23 20:01:03 2026 +0300|mediatek: comfast cf-wr632ax: add all-in-UBI layout
+87d83d898a|Ryan Leung|Wed Sep 9 20:46:36 2026 +0800|mediatek: filogic: comfast cf-wr632ax: replace label with openwrt,netdev-name
+06f522e5a7|Ryan Leung|Sun Jul 26 00:35:43 2026 +0800|mediatek: filogic: comfast cf-wr632ax: add fan tachometer & increase PWM period
+f5f7a6ec65|Christopher Hill|Thu Nov 5 22:13:03 2026 -0500|hostapd: fix GTK rekey on dynamic VLANs
+08b033cbb6|Oldřich Jedlička|Sat Nov 21 23:19:28 2026 +0100|hostapd: backport the VLAN of the PSK on FT-PSK roaming
+3c6af93e2b|Christopher Griffin|Wed Nov 11 00:24:03 2026 -0600|hostapd: ucode: don't crash in set_bss_order() on a BSS that is gone
+1197f93eaa|Felix Fietkau|Fri Oct 2 09:42:42 2026 +0200|hostapd: ubus bss_transition_request frees its neighbour report buffer
+579d11e69e|Felix Fietkau|Fri Oct 2 09:40:35 2026 +0200|hostapd: ubus bss_transition_request refuses values its fields cannot hold
+8f4d5401b3|Felix Fietkau|Tue Sep 29 07:36:36 2026 +0200|hostapd: ubus: drop the bans of a BSS that goes away
+535f934cd4|Felix Fietkau|Tue Sep 29 07:35:18 2026 +0200|hostapd: ubus: count a reference only for a BSS object that was added
+318cdbe8c0|Felix Fietkau|Tue Sep 29 07:35:18 2026 +0200|hostapd: ubus: count a reference only for a BSS object that was added
+f02d0676ab|Felix Fietkau|Wed Sep 2 04:00:58 2026 +0200|hostapd: stop building the MBO transition IE from uninitialised values
+72437d2194|Felix Fietkau|Fri Jul 10 13:58:10 2026 +0200|hostapd: ucode: fix per-station PSK list parsing in sta_auth
+
+
+</details>
