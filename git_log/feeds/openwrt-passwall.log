@@ -1,9 +1,0 @@
-<details> <summary> <b>openwrt-passwall new commit log :rocket: </b> </summary>
-
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/74103b6b1f790a7afa64f8bf4bcd0a4030e4df0e...1eb5502b6b90012d23b585f17afce13ea76a25d2)  
-:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
-
-SHA|Author|Date|Message
--|-|-|-
-1eb5502b|lwbwrt|Tue Dec 8 21:44:36 2026 +0800|luci: migrate Xray mux settings to Multiplex
-</details>

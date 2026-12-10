@@ -1,9 +1,9 @@
 <details> <summary> <b>openwrt-passwall2 new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall2/compare/07d5968bea8a984a79bb744b8d1540ce3bfafbc1...0c4c3b516ed78ef3856f115def9ac410660648d1)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall2/compare/0c4c3b516ed78ef3856f115def9ac410660648d1...bc90b12dd2ca54b956b207973cddb75aa1b79def)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-0c4c3b5|lwbwrt|Tue Dec 8 22:49:02 2026 +0800|luci: migrate Xray mux settings to Multiplex
+bc90b12|handsomeji|Wed Dec 9 19:54:57 2026 +0800|luci: add `uid` `gid` bypass proxy option
 </details>

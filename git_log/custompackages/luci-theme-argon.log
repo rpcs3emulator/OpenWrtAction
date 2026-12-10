@@ -1,11 +1,9 @@
 <details> <summary> <b>luci-theme-argon new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/jerrykuku/luci-theme-argon/compare/f3dfefb71b3790c28e372dd392adb152ae87e2a3...e570cb3d0e2ad4f9d5105d30a55aaa5938a384f6)  
+#### [:mega: Full Changelog. ](https://github.com/jerrykuku/luci-theme-argon/compare/e570cb3d0e2ad4f9d5105d30a55aaa5938a384f6...18aebbe2a76f1047a8fd5d1ff26bf7c0e7eb834d)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-e570cb3|github-actions[bot]|Tue Dec 8 19:36:58 2026 +0800|docs: sync release notes for v3.2.1
-2d62d7f|jerrykuku|Tue Dec 8 11:16:42 2026 +0000|release: v3.2.1
-bd41b59|jerrykuku|Tue Dec 8 11:11:00 2026 +0000|fix(theme): correct content focus outline and SSR status spacing
+18aebbe|jerrykuku|Wed Dec 9 05:22:20 2026 +0000|fix(theme): restore white text and icons on accent backgrounds
 </details>
