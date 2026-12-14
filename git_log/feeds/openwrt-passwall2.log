@@ -1,9 +1,11 @@
 <details> <summary> <b>openwrt-passwall2 new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall2/compare/bc90b12dd2ca54b956b207973cddb75aa1b79def...ff44db70d5d3460a1f65fc75be0ab640024aaeab)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall2/compare/ff44db70d5d3460a1f65fc75be0ab640024aaeab...f1d6aab0065cb8787d35b3a4aa3e428cea0a99a0)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-ff44db7|lwbwrt|Sat Dec 12 17:34:01 2026 +0800|luci: add maxRTT to Xray leastLoad balancer
+f1d6aab|lwbwrt|Sun Dec 13 23:18:31 2026 +0800|luci: mux is compatible with older versions of xray
+8ccf3d5|lwbwrt|Sun Dec 13 18:12:53 2026 +0800|luci: Fix node list Save & Apply feedback
+929d6ea|lwbwrt|Sun Dec 13 17:47:24 2026 +0800|luci: add QUIC sniff fallback rule in sing-box
 </details>
