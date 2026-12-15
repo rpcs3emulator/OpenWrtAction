@@ -1,0 +1,12 @@
+<details> <summary> <b>luci-theme-argon new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/jerrykuku/luci-theme-argon/compare/18aebbe2a76f1047a8fd5d1ff26bf7c0e7eb834d...a21343ea7f5817e7aaacdab27dc729864590c417)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+a21343e|jerrykuku|Mon Dec 14 08:58:57 2026 +0000|fix(theme): show hyphens in hostnames
+f93808a|github-actions[bot]|Mon Dec 14 15:28:50 2026 +0800|docs: sync release notes for v3.2.2
+435760b|jerrykuku|Mon Dec 14 07:01:58 2026 +0000|release: v3.2.2
+53cee83|jerrykuku|Mon Dec 14 06:50:15 2026 +0000|fix(overview): keep NSS readings visible on narrow screens
+</details>
