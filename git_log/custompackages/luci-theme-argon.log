@@ -1,0 +1,11 @@
+<details> <summary> <b>luci-theme-argon new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/jerrykuku/luci-theme-argon/compare/a21343ea7f5817e7aaacdab27dc729864590c417...0968f7ab22571b45ab28b3950b566740dc303062)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+0968f7a|jerrykuku|Wed Dec 16 10:42:01 2026 +0000|fix(connections): keep the scroll position during table refreshes
+0426835|jerrykuku|Wed Dec 16 10:42:01 2026 +0000|fix(login): restore the regular hostname weight and color
+e321802|jerrykuku|Wed Dec 16 10:42:01 2026 +0000|fix(forms): distinguish disabled fields and placeholder hints
+</details>

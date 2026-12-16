@@ -1,10 +1,10 @@
 <details> <summary> <b>openwrt-passwall new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/e4b4564e867e170708c122ab21481b4966401afd...907646b882188306b0c7f1ecf1932bcb8689efc4)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/907646b882188306b0c7f1ecf1932bcb8689efc4...bb0a007a778ab643c4b9a700c89f21316664d696)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-907646b8|lwbwrt|Wed Dec 16 00:27:34 2026 +0800|luci: Refresh lan sets when LAN CIDRs change
-0b112136|lwbwrt|Tue Dec 15 22:48:49 2026 +0800|luci: Reuse parseURL for subscription links
+bb0a007a|lwbwrt|Wed Dec 16 23:45:10 2026 +0800|luci: show PassWall resource usage on homepage
+ffe4bee6|lwbwrt|Wed Dec 16 20:00:56 2026 +0800|luci: optimize batch node deletion and socks configuration removal
 </details>
