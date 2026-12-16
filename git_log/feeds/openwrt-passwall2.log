@@ -1,0 +1,10 @@
+<details> <summary> <b>openwrt-passwall2 new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall2/compare/f1d6aab0065cb8787d35b3a4aa3e428cea0a99a0...6c119265481f9b4ab8c1857b8c077422275860e5)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+6c11926|lwbwrt|Wed Dec 16 00:11:52 2026 +0800|luci: Refresh direct sets when LAN CIDRs change
+d680506|lwbwrt|Tue Dec 15 22:59:13 2026 +0800|luci: Reuse parseURL for subscription links
+</details>
