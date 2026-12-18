@@ -1,9 +1,9 @@
 <details> <summary> <b>openwrt-passwall2 new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall2/compare/16297c037ff35ef8e3e2295aafeb33276234c383...87f42114d0e04cfe04a85c8aa346325c13d9755b)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall2/compare/87f42114d0e04cfe04a85c8aa346325c13d9755b...b479773f5cf9ecea2e7d70d24cb016ce57192446)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-87f4211|lwbwrt|Thu Dec 17 21:41:45 2026 +0800|luci: add XUDP policy for multiplex in Xray
+b479773|YourLi|Fri Dec 18 20:47:42 2026 +0800|luci: pin dropdown search bar and scope scrollbar to node list (#1380)
 </details>
