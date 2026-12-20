@@ -1,0 +1,9 @@
+<details> <summary> <b>openwrt-passwall2 new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall2/compare/b479773f5cf9ecea2e7d70d24cb016ce57192446...5f3a8d7536e8acaababf856ed237cffbae52af1f)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+5f3a8d7|YourLi|Sun Dec 20 23:39:16 2026 +0800|luci: fix node selector responsive width collapse and multivalue height overflow (#1379)
+</details>

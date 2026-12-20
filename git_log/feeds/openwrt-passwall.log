@@ -1,10 +1,9 @@
 <details> <summary> <b>openwrt-passwall new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/311ca339ca3aed036e148b6222e7c6a815bac5a8...14260baa9c4bc035d7d625ff870a967ca5a2cc09)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/14260baa9c4bc035d7d625ff870a967ca5a2cc09...a84a571facfba3fa0f7eed96639e5069d40f2be7)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-14260baa|lwbwrt|Sat Dec 19 23:57:25 2026 +0800|luci: add shunt node tips to FAQ
-e8429cab|lwbwrt|Sat Dec 19 15:31:02 2026 +0800|luci: adjust DNS handling when using shunt nodes
+a84a571f|YourLi|Sun Dec 20 23:39:16 2026 +0800|luci: fix node selector responsive width collapse and multivalue height overflow
 </details>
