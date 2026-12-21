@@ -1,0 +1,9 @@
+<details> <summary> <b>openwrt-passwall-packages new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall-packages/compare/bebbcc24c9d6b2736763d0b35f478ca294d4d52c...c64fa3fe4454989e709855d18fd2a4392351fdf5)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+c64fa3f|David Mandy|Mon Dec 21 17:36:44 2026 +0800|Ensure compatibility with upstream Rust settings. Incorporate changes from the official upstream repository: https://github.com/openwrt/packages/commit/3a9f8b5d422b2f1f9913b1f4411b22cb9fd12cb4 Signed-off-by: David Mandy <smallprogramzhusir@gmail.com>
+</details>
