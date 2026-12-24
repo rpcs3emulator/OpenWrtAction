@@ -1,9 +1,0 @@
-<details> <summary> <b>luci-theme-argon new commit log :rocket: </b> </summary>
-
-#### [:mega: Full Changelog. ](https://github.com/jerrykuku/luci-theme-argon/compare/38ec449c45fabf031f0aac4909977037743e9f93...2480bac3c54b6dddcbef463b7bb106230deac9ae)  
-:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
-
-SHA|Author|Date|Message
--|-|-|-
-2480bac|jerrykuku|Wed Dec 23 09:47:36 2026 +0000|fix(apk): keep the active downloader during Argon installs and upgrades
-</details>

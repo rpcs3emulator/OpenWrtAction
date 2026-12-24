@@ -1,9 +1,0 @@
-<details> <summary> <b>openwrt-passwall-packages new commit log :rocket: </b> </summary>
-
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall-packages/compare/2cf716e4682d31f7ec882c04a3f9bfcdcd6c9d8f...2aa6a1db882bc0d3d00d2a74d39c343b4dbcebbe)  
-:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
-
-SHA|Author|Date|Message
--|-|-|-
-2aa6a1d|David Mandy|Wed Dec 23 21:55:38 2026 +0800|sing-box: update to 1.14.11 (#803)
-</details>
