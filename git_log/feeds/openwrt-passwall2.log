@@ -1,11 +1,10 @@
 <details> <summary> <b>openwrt-passwall2 new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall2/compare/0cfefe0a2a62ed9aba0215b2e087580810db3e20...8181a27361fef65f28d59d6e1d31e02f24bbf9a3)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall2/compare/8181a27361fef65f28d59d6e1d31e02f24bbf9a3...4764c7deee432aa5d649de5d28c9d4a6c55b0007)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-8181a27|lwbwrt|Fri Dec 25 00:24:17 2026 +0800|luci: query installed APK version offline and load app version asynchronously
-5485629|lwbwrt|Thu Dec 24 10:18:20 2026 +0800|luci: allow stopping disabled services during subscription and rule updates
-a2885c3|lwbwrt|Thu Dec 24 09:38:09 2026 +0800|luci: retain the latest 500 log lines instead of clearing the entire log
+4764c7d|lwbwrt|Fri Dec 25 16:09:19 2026 +0800|luci: fix node URL tests when the service is stopped
+5e89e68|lwbwrt|Fri Dec 25 15:56:18 2026 +0800|luci: simplify transparent proxy detection
 </details>

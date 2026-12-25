@@ -1,14 +1,12 @@
 <details> <summary> <b>openwrt-passwall new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/becd8196b2ad41a8fa1e06a6fc7c3b6c555dc0e3...c6f8a8a3133b1cea3cee21dc50fe01595614cbb4)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/c6f8a8a3133b1cea3cee21dc50fe01595614cbb4...bb5fc7c88a826a9fac4d3a018cee0d4e152ca696)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-c6f8a8a3|lwbwrt|Fri Dec 25 00:23:22 2026 +0800|luci: query installed APK version offline and load app version asynchronously
-107cfc6f|lwbwrt|Thu Dec 24 23:03:31 2026 +0800|luci: make node IP bypass optional
-67d03eb0|lwbwrt|Thu Dec 24 20:37:19 2026 +0800|luci: run proxy processes with dedicated GID to prevent routing loops
-e149cd13|lwbwrt|Thu Dec 24 17:34:09 2026 +0800|luci: unify direct command execution and bypass proxy for node ping tests
-afa01c9b|lwbwrt|Thu Dec 24 10:17:08 2026 +0800|luci: allow stopping disabled services during subscription and rule updates
-745dd761|lwbwrt|Thu Dec 24 09:35:13 2026 +0800|luci: retain the latest 500 log lines instead of clearing the entire log
+bb5fc7c8|lwbwrt|Fri Dec 25 17:39:15 2026 +0800|luci: create missing nftables base chains when the table already exists
+6c8171cc|lwbwrt|Fri Dec 25 16:10:21 2026 +0800|luci: fix node URL tests when the service is stopped
+8eaf5554|lwbwrt|Fri Dec 25 15:55:24 2026 +0800|luci: simplify transparent proxy detection
+587c2a0b|Flynn|Fri Dec 25 13:01:42 2026 +0800|luci: use flat settings for the DNS SOCKS outbound (Xray 26.12.22+) (#4542)
 </details>
