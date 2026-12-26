@@ -1,10 +1,9 @@
 <details> <summary> <b>openwrt-passwall2 new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall2/compare/8181a27361fef65f28d59d6e1d31e02f24bbf9a3...4764c7deee432aa5d649de5d28c9d4a6c55b0007)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall2/compare/4764c7deee432aa5d649de5d28c9d4a6c55b0007...0b70ea5e77a89ebbc7292159b59ddb3c41728e59)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-4764c7d|lwbwrt|Fri Dec 25 16:09:19 2026 +0800|luci: fix node URL tests when the service is stopped
-5e89e68|lwbwrt|Fri Dec 25 15:56:18 2026 +0800|luci: simplify transparent proxy detection
+0b70ea5|lwbwrt|Sat Dec 26 22:05:55 2026 +0800|luci: improve mobile status card layout and prevent theme style conflicts
 </details>

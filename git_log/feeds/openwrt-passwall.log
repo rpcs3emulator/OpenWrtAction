@@ -1,12 +1,11 @@
 <details> <summary> <b>openwrt-passwall new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/c6f8a8a3133b1cea3cee21dc50fe01595614cbb4...bb5fc7c88a826a9fac4d3a018cee0d4e152ca696)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/bb5fc7c88a826a9fac4d3a018cee0d4e152ca696...4458257edd9a5a2c9dd6b2997d1dccd171aa240e)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-bb5fc7c8|lwbwrt|Fri Dec 25 17:39:15 2026 +0800|luci: create missing nftables base chains when the table already exists
-6c8171cc|lwbwrt|Fri Dec 25 16:10:21 2026 +0800|luci: fix node URL tests when the service is stopped
-8eaf5554|lwbwrt|Fri Dec 25 15:55:24 2026 +0800|luci: simplify transparent proxy detection
-587c2a0b|Flynn|Fri Dec 25 13:01:42 2026 +0800|luci: use flat settings for the DNS SOCKS outbound (Xray 26.12.22+) (#4542)
+4458257e|lwbwrt|Sat Dec 26 22:01:36 2026 +0800|luci: improve mobile status card layout and prevent theme style conflicts
+e32f9c43|lwbwrt|Sat Dec 26 16:27:54 2026 +0800|luci: bump 26.12.26
+aca51fff|lwbwrt|Sat Dec 26 16:22:29 2026 +0800|luci: enable node IP bypass when iptables-mod-extra is missing
 </details>
