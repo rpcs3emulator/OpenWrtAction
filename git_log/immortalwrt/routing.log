@@ -1,9 +1,0 @@
-<details> <summary> <b>routing new commit log :rocket: </b> </summary>
-
-#### [:mega: Full Changelog. ](https://github.com/openwrt/routing/compare/2fbee0995fddbc9fa28fd761d630e86acdd77bfc...373928afa46e63cbe273d037397b7ba52a47fb23)  
-:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
-
-SHA|Author|Date|Message
--|-|-|-
-373928a|Josef Schlehofer|Fri Dec 25 19:51:33 2026 +0100|batmand: fix security issues
-</details>

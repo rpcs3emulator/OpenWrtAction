@@ -1,11 +1,13 @@
 <details> <summary> <b>openwrt-passwall new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/bb5fc7c88a826a9fac4d3a018cee0d4e152ca696...4458257edd9a5a2c9dd6b2997d1dccd171aa240e)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/4458257edd9a5a2c9dd6b2997d1dccd171aa240e...7a5a287980a334741cd4204022b9b18bbd5a7442)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-4458257e|lwbwrt|Sat Dec 26 22:01:36 2026 +0800|luci: improve mobile status card layout and prevent theme style conflicts
-e32f9c43|lwbwrt|Sat Dec 26 16:27:54 2026 +0800|luci: bump 26.12.26
-aca51fff|lwbwrt|Sat Dec 26 16:22:29 2026 +0800|luci: enable node IP bypass when iptables-mod-extra is missing
+7a5a2879|lwbwrt|Mon Dec 28 00:16:21 2026 +0800|luci: improve subscription node matching for nodes sharing the same address and port
+b1c329fd|Flynn|Sun Dec 27 20:10:23 2026 +0800|luci: use flat settings for the SOCKS outbound in gen_proto_config (Xray 26.12.22+) (#4548)
+55edbc83|lwbwrt|Sun Dec 27 20:01:46 2026 +0800|luci: optimize Luci update logic
+9e20a2ea|lwbwrt|Sun Dec 27 11:31:29 2026 +0800|luci: serialize server lifecycle operations with flock
+eda2738f|lwbwrt|Sun Dec 27 11:07:14 2026 +0800|luci: fix server startup and prevent duplicate server processes
 </details>
