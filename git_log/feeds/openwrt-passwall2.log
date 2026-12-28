@@ -1,14 +1,11 @@
 <details> <summary> <b>openwrt-passwall2 new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall2/compare/0b70ea5e77a89ebbc7292159b59ddb3c41728e59...2be9b99f68e5f749c80847e3bbc06e95a6826b24)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall2/compare/2be9b99f68e5f749c80847e3bbc06e95a6826b24...7d543f5622596d27cd17c6ce86b5d3692fbf61a6)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-2be9b99|lwbwrt|Mon Dec 28 00:16:49 2026 +0800|luci: improve subscription node matching for nodes sharing the same address and port
-c3e9343|Graveyard9988|Sun Dec 27 11:28:07 2026 +0330|luci: support complete Xray JSON subscriptions (#1372)
-48d37fe|Graveyard9988|Sun Dec 27 11:25:24 2026 +0330|ci: pin GitHub Actions to full commit SHAs (#1384)
-79b4435|AmirGHaghighi|Sun Dec 27 11:24:27 2026 +0330|Update README.md (#1377)
-f0c9c01|lwbwrt|Sun Dec 27 11:32:08 2026 +0800|luci: serialize server lifecycle operations with flock
-1d67fa6|lwbwrt|Sun Dec 27 11:05:23 2026 +0800|luci: fix server startup and prevent duplicate server processes
+7d543f5|lwbwrt|Mon Dec 28 22:30:42 2026 +0800|luci: use direct connections to fetch certificate fingerprints
+3440dca|lwbwrt|Mon Dec 28 22:16:16 2026 +0800|luci: optimize log display
+65ccd12|Graveyard9988|Mon Dec 28 15:04:17 2026 +0330|luci: restore external geosite domains in Xray shunt rules (#1395)
 </details>
