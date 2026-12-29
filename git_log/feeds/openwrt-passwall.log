@@ -1,14 +1,12 @@
 <details> <summary> <b>openwrt-passwall new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/7a5a287980a334741cd4204022b9b18bbd5a7442...6bef71fb55247a9cc60bb37d6975132d0d8fcda1)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/6bef71fb55247a9cc60bb37d6975132d0d8fcda1...0a520028e8e6a7927bfb5414b47a71b17f5fdd53)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-6bef71fb|lwbwrt|Mon Dec 28 22:43:30 2026 +0800|luci: fix iptables rule loss on firewall reload
-f9b0b76a|lwbwrt|Mon Dec 28 22:30:20 2026 +0800|luci: use direct connections to fetch certificate fingerprints
-b5da79c2|lwbwrt|Mon Dec 28 22:14:28 2026 +0800|luci: optimize log display
-d853f6cf|lwbwrt|Mon Dec 28 17:55:38 2026 +0800|luci: fix ACL proxy mode being overridden when using the global node
-3c14821e|lwbwrt|Mon Dec 28 17:02:59 2026 +0800|luci: add Traditional Chinese translations
-c0825ddf|lwbwrt|Mon Dec 28 11:34:12 2026 +0800|luci: add i18n support for logs and standardize log indentation
+0a520028|lwbwrt|Wed Dec 30 01:45:51 2026 +0800|luci: Avoid temporary UCI writes when switching nodes and cores
+87edf50a|lwbwrt|Tue Dec 29 20:39:25 2026 +0800|luci: optimize node selector rendering and caching
+1d248b92|lwbwrt|Tue Dec 29 09:34:24 2026 +0800|luci: handle nftables rule snapshot and restore failures
+0d1bde4d|lwbwrt|Tue Dec 29 09:24:31 2026 +0800|luci: restore iptables rules atomically per table on firewall reload
 </details>

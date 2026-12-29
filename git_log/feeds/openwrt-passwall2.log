@@ -1,11 +1,11 @@
 <details> <summary> <b>openwrt-passwall2 new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall2/compare/2be9b99f68e5f749c80847e3bbc06e95a6826b24...7d543f5622596d27cd17c6ce86b5d3692fbf61a6)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall2/compare/7d543f5622596d27cd17c6ce86b5d3692fbf61a6...e5da063cd6502ccbf17dd69db0f32bfb992d350c)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-7d543f5|lwbwrt|Mon Dec 28 22:30:42 2026 +0800|luci: use direct connections to fetch certificate fingerprints
-3440dca|lwbwrt|Mon Dec 28 22:16:16 2026 +0800|luci: optimize log display
-65ccd12|Graveyard9988|Mon Dec 28 15:04:17 2026 +0330|luci: restore external geosite domains in Xray shunt rules (#1395)
+e5da063|lwbwrt|Wed Dec 30 01:54:44 2026 +0800|luci: Avoid temporary UCI writes when switching nodes and cores
+3f27a29|lwbwrt|Tue Dec 29 20:43:53 2026 +0800|luci: optimize node selector rendering and caching
+b24099c|Graveyard9988|Tue Dec 29 05:22:44 2026 +0330|luci: bind CN shunt rules to their intended outbounds (#1398)
 </details>
