@@ -1,11 +1,16 @@
 <details> <summary> <b>openwrt-passwall2 new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall2/compare/7d543f5622596d27cd17c6ce86b5d3692fbf61a6...e5da063cd6502ccbf17dd69db0f32bfb992d350c)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall2/compare/e5da063cd6502ccbf17dd69db0f32bfb992d350c...23ee45b359ee57d29af1f303534571d97272e3e8)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-e5da063|lwbwrt|Wed Dec 30 01:54:44 2026 +0800|luci: Avoid temporary UCI writes when switching nodes and cores
-3f27a29|lwbwrt|Tue Dec 29 20:43:53 2026 +0800|luci: optimize node selector rendering and caching
-b24099c|Graveyard9988|Tue Dec 29 05:22:44 2026 +0330|luci: bind CN shunt rules to their intended outbounds (#1398)
+23ee45b|Graveyard9988|Wed Dec 30 21:38:52 2026 +0330|luci: redact HTTP(S) URLs in echolog (#1397)
+87efe05|Graveyard9988|Wed Dec 30 21:37:45 2026 +0330|luci: port the Xray JSON helper from ucode to Lua (#1396)
+d60f13c|Mohammad Esteki|Wed Dec 30 21:22:34 2026 +0330|luci: add support for custom HWID (#1338)
+c701b67|lwbwrt|Wed Dec 30 20:49:46 2026 +0800|luci: improve language fallback when auto_lang is missing
+0bc0507|lwbwrt|Wed Dec 30 20:07:49 2026 +0800|luci: skip empty sing-box shunt rules
+506edbd|lwbwrt|Wed Dec 30 19:46:29 2026 +0800|luci: fix Xray shunt rules and allow leastLoad expected=1
+72a10c3|lwbwrt|Wed Dec 30 17:29:05 2026 +0800|luci: preserve plus signs when parsing ss subscription links
+ca364e3|lwbwrt|Wed Dec 30 09:44:52 2026 +0800|luci: delete protocol when switching to cores without one
 </details>

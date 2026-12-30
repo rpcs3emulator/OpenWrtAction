@@ -1,12 +1,15 @@
 <details> <summary> <b>openwrt-passwall new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/6bef71fb55247a9cc60bb37d6975132d0d8fcda1...0a520028e8e6a7927bfb5414b47a71b17f5fdd53)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/0a520028e8e6a7927bfb5414b47a71b17f5fdd53...8f8d06e5ed36983d86168ac5e6ed4c0102627dc7)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-0a520028|lwbwrt|Wed Dec 30 01:45:51 2026 +0800|luci: Avoid temporary UCI writes when switching nodes and cores
-87edf50a|lwbwrt|Tue Dec 29 20:39:25 2026 +0800|luci: optimize node selector rendering and caching
-1d248b92|lwbwrt|Tue Dec 29 09:34:24 2026 +0800|luci: handle nftables rule snapshot and restore failures
-0d1bde4d|lwbwrt|Tue Dec 29 09:24:31 2026 +0800|luci: restore iptables rules atomically per table on firewall reload
+8f8d06e5|lwbwrt|Wed Dec 30 20:49:18 2026 +0800|luci: improve language fallback when auto_lang is missing
+3009de22|lwbwrt|Wed Dec 30 20:06:55 2026 +0800|luci: skip empty sing-box shunt rules
+a106e257|lwbwrt|Wed Dec 30 19:47:36 2026 +0800|luci: fix Xray shunt rules and allow leastLoad expected=1
+53789ddb|lwbwrt|Wed Dec 30 17:28:00 2026 +0800|luci: preserve plus signs when parsing ss subscription links
+c69616de|Mita Hill|Wed Dec 30 16:51:57 2026 +0800|luci: add reload leak protection for nftables (#4551)
+899c9be1|lwbwrt|Wed Dec 30 15:39:29 2026 +0800|luci: preserve upstream TTL for SmartDNS proxy and auto groups
+8e4de4c7|lwbwrt|Wed Dec 30 09:42:52 2026 +0800|luci: delete protocol when switching to cores without one
 </details>
