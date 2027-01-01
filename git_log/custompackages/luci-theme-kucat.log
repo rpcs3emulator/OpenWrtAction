@@ -1,10 +1,15 @@
 <details> <summary> <b>luci-theme-kucat new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/sirpdboy/luci-theme-kucat/compare/b9dd88fc02610ba6c38a7af82bcb9e684c4dd27c...eebe3467f0042dc14376fca59c81d987357c19c4)  
+#### [:mega: Full Changelog. ](https://github.com/sirpdboy/luci-theme-kucat/compare/eebe3467f0042dc14376fca59c81d987357c19c4...eab3f14e5214b76831c042608381230b43054af7)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-eebe346|Pdboy Sir|Fri Jan 1 02:11:41 2027 +0800|Refactor build preparation steps in Build.yml
-f6dd356|Pdboy Sir|Fri Jan 1 01:48:29 2027 +0800|up kucat 3.4.5 fix upload and download sure
+eab3f14|Pdboy Sir|Fri Jan 1 17:36:02 2027 +0800|Fix formatting and update release notes generation
+75c8779|Pdboy Sir|Fri Jan 1 17:34:47 2027 +0800|Update Build.yml
+5cd2a59|Pdboy Sir|Fri Jan 1 17:26:06 2027 +0800|Update Build.yml
+a932d14|Pdboy Sir|Fri Jan 1 14:54:18 2027 +0800|Update Build.yml
+8ea5c60|Pdboy Sir|Fri Jan 1 14:35:01 2027 +0800|Update Build.yml
+b3b8efb|Pdboy Sir|Fri Jan 1 14:19:23 2027 +0800|a
+5dc0d98|Pdboy Sir|Fri Jan 1 10:48:51 2027 +0800|Update Build.yml
 </details>

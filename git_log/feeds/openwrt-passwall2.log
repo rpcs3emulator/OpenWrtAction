@@ -1,15 +1,14 @@
 <details> <summary> <b>openwrt-passwall2 new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall2/compare/23ee45b359ee57d29af1f303534571d97272e3e8...031f84f6d04a628ddfbd3526fe9c59ac6f9b08b7)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall2/compare/031f84f6d04a628ddfbd3526fe9c59ac6f9b08b7...aff0772ad04259f6f3a7e9012740909d34bc8978)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-031f84f|handsomeji|Fri Jan 1 00:32:43 2027 +0800|luci: bump 27.1.1
-dce4bf1|lwbwrt|Thu Dec 31 20:56:22 2026 +0800|luci: fix DHCP hosts file permissions for dnsmasq
-879dbfc|lwbwrt|Thu Dec 31 20:15:27 2026 +0800|luci: avoid duplicate service stops and serialize core updates
-48e92cd|ohbaby30|Thu Dec 31 15:11:07 2026 +0800|luci: decode the VLESS ID when importing share links (#1405)
-2933609|lwbwrt|Thu Dec 31 13:24:32 2026 +0800|luci: regenerate HAProxy config safely and respect descriptor limits
-a3c70c2|lwbwrt|Thu Dec 31 09:45:13 2026 +0800|luci: migrate Xray outbound protocol from freedom to direct
-72ec77d|Claniel|Wed Dec 30 21:18:57 2026 +0000|luci: keep unencoded characters in subscription links
+aff0772|lwbwrt|Sat Jan 2 01:25:25 2027 +0800|luci: xray: prioritize balancer loopback rules over shunt rules
+a51e1ed|David Mandy|Sat Jan 2 01:21:39 2027 +0800|ci: optimize code Optimize OpenWrt SDK download speeds and add support for executing custom scripts.
+eb4cf94|lwbwrt|Sat Jan 2 01:06:04 2027 +0800|luci: avoid DNS blocking for conditional blackhole rules
+4b3c9ce|lwbwrt|Sat Jan 2 00:34:46 2027 +0800|luci: fix shunt rule validation for Xray and sing-box
+bc8137f|lwbwrt|Fri Jan 1 23:18:42 2027 +0800|luci: improve XHTTP support
+4cc52f6|handsomeji|Fri Jan 1 20:21:23 2027 +0800|ci: sdk switch to openwrt-25.12.7
 </details>
